@@ -1,0 +1,19 @@
+{
+  "name": "claude",
+  "version": "1.0.0",
+  "description": "",
+  "main": "create-presentation.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:34362/git/fareedkhan-27/claude"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
